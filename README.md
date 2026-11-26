@@ -44,4 +44,4 @@ The project explores automation across software and workflows, including systems
 
 [Portfolio (PT-BR)](https://lugarty.github.io/) · [Portfolio (EN)](https://lugarty.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/an%C3%ADsio-oliveira-albuquerque-filho-a01568292/)
 
-Open to software engineering internship opportunities, particularly in backend development, automation and applied AI.
+Open to software engineering internship or others IT opportunities
