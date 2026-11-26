@@ -2,6 +2,8 @@
 
 **Software Engineering Student | Backend, Automation and Applied AI**
 
+**Portfolio:** [Português (PT-BR)](https://lugarty.github.io/) · [English (EN)](https://lugarty.github.io/en/)
+
 I'm a Software Engineering student at Universidade Católica do Salvador (UCSal), based in Salvador, Brazil. I build software with a focus on backend development, distributed systems, automation and practical applications of artificial intelligence.
 
 I approach projects by understanding the problem, designing practical solutions and validating results through testing. I'm particularly interested in connecting AI agents to real-world software and workflows.
@@ -40,6 +42,6 @@ The project explores automation across software and workflows, including systems
 
 ## Connect
 
-[Personal website](https://lugarty.github.io/) · [English portfolio](https://lugarty.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/an%C3%ADsio-oliveira-albuquerque-filho-a01568292/)
+[Portfolio (PT-BR)](https://lugarty.github.io/) · [Portfolio (EN)](https://lugarty.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/an%C3%ADsio-oliveira-albuquerque-filho-a01568292/)
 
 Open to software engineering internship opportunities, particularly in backend development, automation and applied AI.
